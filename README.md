@@ -160,10 +160,9 @@ Personal site — Next.js 16 (App Router), TypeScript, Tailwind 4, shadcn/ui, de
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Zapalloman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=7aa2f7&text_color=c0caf5&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Zapalloman&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=ff9e64&currStreakLabel=7aa2f7" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zapalloman&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&langs_count=8&card_width=320" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zapalloman&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&langs_count=8" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/wakatime?username=Zapalloman&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Zapalloman&bg_color=1a1b27&color=7aa2f7&line=7aa2f7&point=c0caf5&area=true&area_color=7aa2f7&hide_border=true&custom_title=Contribution+Activity" width="98%" />
 
 </div>
 
