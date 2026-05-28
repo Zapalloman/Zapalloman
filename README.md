@@ -98,12 +98,12 @@ A sovereign, multi-LLM, multi-device personal AI assistant. Voice loop (STT/TTS,
 </td>
 <td width="50%" valign="top">
 
-#### maze-opti-supersolver
-A maze game over HTTP plus three solvers compared head-to-head — naive Python → disciplined Python → native Rust over a packed-bit grid. Same BFS, two orders of magnitude faster.
+#### Flujo &nbsp;·&nbsp; <sub>`private`</sub>
+A Kanban-style task management SaaS — drag-and-drop boards, columns and cards to organize work in real time. Built as a multi-tenant web product with a clean, focused UI.
 <br/><br/>
-`Rust` · `Python` · `ctypes`
+`TypeScript` · `Next.js` · `Kanban` · `SaaS`
 <br/>
-[→ repo](https://github.com/Zapalloman/maze-opti-supersolver)
+[→ live](https://flujomanager.vercel.app)
 
 </td>
 </tr>
