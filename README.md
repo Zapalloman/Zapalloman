@@ -3,11 +3,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Javier%20Far%C3%ADas&fontSize=58&fontColor=c0caf5&fontAlignY=38&desc=Fullstack%20Developer%20%C2%B7%20AI%2FML%20Systems&descSize=18&descAlignY=60&descAlign=50&animation=fadeIn" width="100%" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=I+build+things+for+the+web.;I+make+LLMs+do+useful+work.;Computer+Science+%40+UNAB%2C+Santiago+CL." alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=I+build+things+for+the+web.;I+make+LLMs+do+useful+work.;Based+in+Santiago%2C+Chile." alt="typing" />
 </a>
 
 <p>
-  <a href="https://javierdev.cl"><img src="https://img.shields.io/badge/javierdev.cl-1a1b27?style=for-the-badge&logo=vercel&logoColor=7aa2f7&labelColor=1a1b27" /></a>
+  <a href="https://javierdev.cl/en"><img src="https://img.shields.io/badge/javierdev.cl-1a1b27?style=for-the-badge&logo=vercel&logoColor=7aa2f7&labelColor=1a1b27" /></a>
   <a href="https://linkedin.com/in/javierfariasc"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7&labelColor=1a1b27" /></a>
   <a href="mailto:javierfariascarcamo.jfc@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=7aa2f7&labelColor=1a1b27" /></a>
   <img src="https://komarev.com/ghpvc/?username=Zapalloman&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" />
@@ -19,19 +19,20 @@
 
 ### About
 
-I'm a fullstack developer and CS student based in Chile. I work across two worlds:
-modern **TypeScript/Next.js** product builds, and **AI/ML systems** — LLM orchestration,
-RAG pipelines, voice agents, and the occasional Rust-accelerated optimization solver
-when Python isn't fast enough.
+I'm a full-stack developer in Santiago, Chile. I work at **AIM Manager** and lead the
+seven-person team building the management system for two fiber internet providers,
+Finet and Cable Mágico.
 
-Most of my projects ship in Spanish first; I write code, comments and docs bilingually.
+I hold a bachelor's degree in Engineering Sciences (cum laude) from UNAB and I'm in the
+fifth year of its Computer Engineering program. I have used **Claude Code** since it came
+out, on most of my projects.
 
 ```yaml
 location:  Santiago, Chile
-studying:  Computer Science @ UNAB
-focus:     Fullstack web · LLM systems · Optimization / OR
-building:  Jarvis — sovereign, multi-LLM personal AI assistant
-open_to:   Internships · Freelance fullstack · ML/AI collaborations
+focus:     Full-stack web · LLM systems · Optimization
+building:  Jarvis, an open source personal AI assistant
+open_to:   Freelance and part-time projects
+languages: Spanish (native) · English (advanced)
 ```
 
 ---
@@ -60,6 +61,7 @@ open_to:   Internships · Freelance fullstack · ML/AI collaborations
 <img src="https://img.shields.io/badge/Python-1a1b27?style=flat-square&logo=python&logoColor=7aa2f7" />
 <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=flat-square&logo=fastapi&logoColor=9ece6a" />
 <img src="https://img.shields.io/badge/Node.js-1a1b27?style=flat-square&logo=node.js&logoColor=9ece6a" />
+<img src="https://img.shields.io/badge/NestJS-1a1b27?style=flat-square&logo=nestjs&logoColor=ff7a93" />
 <img src="https://img.shields.io/badge/Rust-1a1b27?style=flat-square&logo=rust&logoColor=ff9e64" />
 <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=flat-square&logo=postgresql&logoColor=7aa2f7" />
 <img src="https://img.shields.io/badge/SQLite-1a1b27?style=flat-square&logo=sqlite&logoColor=7dcfff" />
@@ -70,6 +72,8 @@ open_to:   Internships · Freelance fullstack · ML/AI collaborations
 
 **AI / ML / OR**
 <br/><br/>
+<img src="https://img.shields.io/badge/Claude%20Code-1a1b27?style=flat-square&logo=claude&logoColor=ff9e64" />
+<img src="https://img.shields.io/badge/MCP-1a1b27?style=flat-square&logo=modelcontextprotocol&logoColor=c0caf5" />
 <img src="https://img.shields.io/badge/Ollama-1a1b27?style=flat-square&logo=ollama&logoColor=c0caf5" />
 <img src="https://img.shields.io/badge/LangChain-1a1b27?style=flat-square&logo=langchain&logoColor=9ece6a" />
 <img src="https://img.shields.io/badge/PyTorch-1a1b27?style=flat-square&logo=pytorch&logoColor=ff7a93" />
@@ -84,30 +88,63 @@ open_to:   Internships · Freelance fullstack · ML/AI collaborations
 
 ---
 
-### Featured work
+### Jarvis
+
+<a href="https://github.com/Zapalloman/JARVIS">
+  <img src="https://raw.githubusercontent.com/Zapalloman/JARVIS/main/docs/assets/jarvis-banner.png" width="100%" alt="Jarvis, personal AI assistant, open source" />
+</a>
+
+My largest personal project, now **open source**. A personal AI assistant that runs on my own hardware:
+
+- **Voice:** Spanish and English, with wake word and local speaker recognition.
+- **Memory:** encrypted and stored locally.
+- **Model routing:** picks a local or cloud model for each request, with redaction of personal data.
+- **Real actions:** drives a browser for email and calendar, and asks before it sends, submits or pays.
+
+It is still early and has more than 1,100 automated tests.
+
+`Python` · `FastAPI` · `Ollama` · `MCP` · `TypeScript`
+
+[→ repo](https://github.com/Zapalloman/JARVIS)
+
+---
+
+### More work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### Jarvis &nbsp;·&nbsp; <sub>`private`</sub>
-A sovereign, multi-LLM, multi-device personal AI assistant. Voice loop (STT/TTS, wake word, speaker ID), persistent memory, cost-aware router that prefers local models, and a TUI brain. Phases 0–2 shipped; capabilities layer next.
+#### MeiStock
+Spots products missing from store shelves with cameras, predicts what will run out and gives staff the restocking route that recovers the most sales. Built for Hackathon del Comercio 2026; the demo uses a simulated store.
 <br/><br/>
-`Python` · `Ollama` · `Whisper` · `FastAPI`
+`Svelte` · `NestJS` · `Rust` · `YOLO`
+<br/>
+[→ live](https://bicom-nu.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
+#### 3D Modeler
+Web editor for designing suits on a life-size human body. Shapes adapt to the surface, and designs export with measurements for fabrication. In development.
+<br/><br/>
+`React` · `Three.js` · `TypeScript`
+<br/>
+[→ repo](https://github.com/Zapalloman/3d-modeler)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### Flujo &nbsp;·&nbsp; <sub>`private`</sub>
-A Kanban-style task management SaaS — drag-and-drop boards, columns and cards to organize work in real time. Built as a multi-tenant web product with a clean, focused UI.
+A Kanban-style task management SaaS — drag-and-drop boards, columns and cards to organize work in real time. Includes a calendar, progress reports and role-based permissions.
 <br/><br/>
 `TypeScript` · `Next.js` · `Kanban` · `SaaS`
 <br/>
 [→ live](https://flujomanager.vercel.app)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### ML-Proyecto-1 · Pokédex Chatbot
@@ -118,6 +155,8 @@ Bilingual (es/en) Pokédex assistant — local LLM via Ollama, hybrid RAG (embed
 [→ repo](https://github.com/Zapalloman/ML-Proyecto-1-Chatbot-Paper-)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### Spanish audio/video transcript
@@ -128,8 +167,6 @@ CLI transcription tool optimized for Spanish on low-VRAM NVIDIA GPUs. VAD segmen
 [→ repo](https://github.com/Zapalloman/Spanish-audio-video-transcript)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### karp-3dm-problem
@@ -140,18 +177,10 @@ Group research on Karp's 3-Dimensional Matching (NP-complete, problem #17). Mult
 [→ repo](https://github.com/Zapalloman/karp-3dm-problem)
 
 </td>
-<td width="50%" valign="top">
-
-#### javierdev.cl &nbsp;·&nbsp; <sub>`portfolio`</sub>
-Personal site — Next.js 16 (App Router), TypeScript, Tailwind 4, shadcn/ui, deployed on Vercel.
-<br/><br/>
-`Next.js` · `TypeScript` · `Tailwind` · `shadcn/ui`
-<br/>
-[→ site](https://javierdev.cl)
-
-</td>
 </tr>
 </table>
+
+More at [javierdev.cl/en](https://javierdev.cl/en).
 
 ---
 
@@ -159,16 +188,10 @@ Personal site — Next.js 16 (App Router), TypeScript, Tailwind 4, shadcn/ui, de
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Zapalloman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=7aa2f7&text_color=c0caf5&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zapalloman&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5&langs_count=8&card_width=320" />
+<img src="assets/stats.svg" width="49%" alt="Contributions, active days, pull requests and public repositories in the last 12 months" />
+<img src="assets/languages.svg" width="49%" alt="Number of public repositories using each language" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Zapalloman&bg_color=1a1b27&color=7aa2f7&line=7aa2f7&point=c0caf5&area=true&area_color=7aa2f7&hide_border=true&custom_title=Contribution+Activity" width="98%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Zapalloman&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+<img src="assets/activity.svg" width="99%" alt="Contributions per week over the last 12 months" />
 
 </div>
 
