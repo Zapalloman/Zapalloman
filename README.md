@@ -24,8 +24,7 @@ seven-person team building the management system for two fiber internet provider
 Finet and Cable Mágico.
 
 I hold a bachelor's degree in Engineering Sciences (cum laude) from UNAB and I'm in the
-fifth year of its Computer Engineering program. I have used **Claude Code** since it came
-out, on most of my projects.
+fifth year of its Computer Engineering program.
 
 ```yaml
 location:  Santiago, Chile
